@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width,initial-scale=1" name="viewport">
+        <meta content="BlackStone, barbearia conceito. Cortes clássicos e modernos." name="description">
+        <title>BlackStone | Barbearia</title>
+        <link href="./css/style.css" rel="stylesheet">
+        <script defer="True" src="./js/app.js"></script>
+    </head>
+    <body>
+        <header>
+            <strong class="gold" style="letter-spacing:.2em">BLACKSTONE</strong>
+            <nav><a href="#servicos">Serviços</a><a href="#agenda">Agendar</a></nav>
+        </header>
+        <main>
+            <section class="hero">
+                <span class="eyebrow">Barbearia conceito • Est. 2026</span>
+                <h1>Seu estilo.<br/><span class="gold">Sua assinatura.</span></h1>
+                <p>Precisão, tradição e personalidade em cada detalhe. Uma experiência feita para você.</p>
+                <a class="btn" href="#agenda">Reserve seu horário →</a>
+            </section>
+            <section class="section" id="servicos">
+                <span class="eyebrow">O ritual</span>
+                <h2>Serviços &amp; experiências</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Corte clássico</h3>
+                        <p>Acabamento preciso e consultoria de estilo.</p>
+                        <strong class="gold">R$ 55 · 40 min</strong>
+                    </article>
+                    <article class="card">
+                        <h3>Barba premium</h3>
+                        <p>Toalha quente e cuidado completo.</p>
+                        <strong class="gold">R$ 40 · 30 min</strong>
+                    </article>
+                    <article class="card">
+                        <h3>Experiência completa</h3>
+                        <p>Corte, barba e finalização personalizada.</p>
+                        <strong class="gold">R$ 85 · 70 min</strong>
+                    </article>
+                </div>
+            </section>
+            <section class="section">
+                <h2>O ambiente</h2>
+                <div class="grid gallery"><img alt="Interior de barbearia" loading="lazy" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=700&amp;auto=format&amp;fit=crop"/><img alt="Corte de cabelo em barbearia" loading="lazy" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=700&amp;auto=format&amp;fit=crop"/></div>
+            </section>
+            <section class="section grid">
+                <div>
+                    <span class="eyebrow">Atendimento</span>
+                    <h2>Seu próximo corte começa aqui.</h2>
+                    <p>Terça a sábado, 09h–19h (horário ilustrativo).</p>
+                    <p>Projeto conceitual: não representa um estabelecimento real.</p>
+                    <a class="pill" href="https://www.google.com/maps/search/barbearias+Curitiba" rel="noopener" target="_blank">Exemplo de busca no Maps ↗</a>
+                </div>
+                <form class="card" id="agenda">
+                    <h2>Solicitar horário</h2>
+                    <label>Nome<input id="name" placeholder="Seu nome" required=""/></label>
+                    <label>
+                        Serviço
+                        <select id="service">
+                            <option>Corte clássico</option>
+                            <option>Barba premium</option>
+                            <option>Experiência completa</option>
+                        </select>
+                    </label>
+                    <label>Data<input id="date" required="" type="date"/></label>
+                    <label>
+                        Horário
+                        <select id="time">
+                            <option>09:00</option>
+                            <option>10:30</option>
+                            <option>13:00</option>
+                            <option>15:00</option>
+                            <option>17:00</option>
+                            <option>18:00</option>
+                        </select>
+                    </label>
+                    <button>Preparar mensagem</button>
+                    <p id="result" role="status"></p>
+                    <a class="btn" hidden="" id="wa" rel="noopener" target="_blank">Compartilhar no WhatsApp</a>
+                </form>
+            </section>
+            <section class="section">
+                <h2>Perguntas frequentes</h2>
+                <details>
+                    <summary>Preciso agendar?</summary>
+                    <p>Recomendamos agendar para organizar seu atendimento.</p>
+                </details>
+                <details>
+                    <summary>Quais são as formas de pagamento?</summary>
+                    <p>No modelo comercial, Pix, cartão e dinheiro.</p>
+                </details>
+                <details>
+                    <summary>O agendamento é real?</summary>
+                    <p>Não. Esta página é uma demonstração de portfólio.</p>
+                </details>
+            </section>
+        </main>
+        <footer>BlackStone © 2026 · Marca fictícia · Fotos ilustrativas Unsplash<br/>Projeto pessoal de Rahuan Rebello · Demonstração de portfólio</footer>
+    </body>
+</html>
