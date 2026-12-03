@@ -21,7 +21,7 @@ Explorar design responsivo, apresentação de serviços e conversão de visitant
 
 ## Demonstração
 
-[Acessar o projeto](https://SEU_USUARIO.github.io/Blackstone/)
+[Acessar o projeto](https://rahuan-rebello.github.io/Blackstone/)
 
 A demonstração online poderá ser acessada pelo GitHub Pages após a publicação.
 
